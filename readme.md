@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou Mariana Felipe Nascimento
+# 👋 Olá! Eu sou Mariana Nascimento
 
 💻 Estudante de Desenvolvimento de Sistemas no SENAI.
 🚀 Futura Desenvolvedora de Software.
