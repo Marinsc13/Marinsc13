@@ -1,13 +1,10 @@
 # 👋 Olá! Eu sou Mariana Nascimento
 
 💻 Estudante de Desenvolvimento de Sistemas no SENAI.
-🚀 Futura Desenvolvedora de Software.
 
 ## 👩‍💻 Sobre mim
 
 - 🎓 Técnico em Desenvolvimento de Sistemas (SENAI)
-- 📌 Product Owner do projeto Orion
-- 📌 Scrum Master do projeto NexusTech
 - 🌱 Estudando desenvolvimento de software
 - 🎯 Objetivo: atuar como Desenvolvedora
 
