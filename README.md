@@ -26,15 +26,16 @@
 
 <br>
 
+
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Marinsc13&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1B102E&title_color=C084FC&text_color=E5E1FF&icon_color=A78BFA&locale=pt-br" alt="Estatísticas do GitHub">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Marinsc13&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1B102E&title_color=C084FC&text_color=E5E1FF&icon_color=A78BFA" alt="Estatísticas do GitHub">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marinsc13&layout=compact&langs_count=6&hide_border=true&bg_color=1B102E&title_color=C084FC&text_color=E5E1FF&locale=pt-br" alt="Linguagens mais utilizadas">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=Marinsc13&layout=compact&langs_count=6&hide_border=true&bg_color=1B102E&title_color=C084FC&text_color=E5E1FF" alt="Linguagens mais utilizadas">
 
 </div>
 
@@ -42,11 +43,10 @@
 
 <div align="center">
 
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Marinsc13&bg_color=1B102E&color=C084FC&line=A78BFA&point=E5E1FF&area=true&hide_border=true" alt="Gráfico de atividades do GitHub">
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Marinsc13&bg_color=1B102E&color=C084FC&line=A78BFA&point=E5E1FF&area=true&hide_border=true" alt="Gráfico de atividades do GitHub">
 
 </div>
 
----
 
 ## 🌐 Contato
 
