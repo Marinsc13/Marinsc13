@@ -62,15 +62,6 @@
 
   <br><br>
 
-  **LinkedIn:**  
-  <a href="https://www.linkedin.com/in/mariana-nascimento-954440352/">
-    linkedin.com/in/mariana-nascimento-954440352/
-  </a>
-
-  **GitHub:**  
-  <a href="https://github.com/Marinsc13">
-    github.com/Marinsc13
-  </a>
 
 </div>
 
